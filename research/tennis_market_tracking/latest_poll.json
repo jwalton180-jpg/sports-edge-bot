@@ -1,24 +1,23 @@
 {
-  "cheap_contracts": 100,
+  "cheap_contracts": 47,
   "errors": [],
   "healthy": true,
-  "history_contracts": 100,
+  "history_contracts": 47,
   "late_poll_gap": true,
-  "live_score_states": 10,
-  "observed_at": "2026-12-03T10:52:40.293173+00:00",
-  "open_contracts": 402,
-  "poll_gap_minutes": 1558.6,
+  "live_score_states": 0,
+  "observed_at": "2026-12-04T07:17:27.462839+00:00",
+  "open_contracts": 264,
+  "poll_gap_minutes": 1224.8,
   "post_alert_bid_samples": 0,
   "post_alert_eligible": 0,
   "push_accepted": 0,
   "push_configured": true,
   "push_failed": 0,
-  "score_verified": true,
-  "suppressed_unverified_or_late": 10,
+  "score_verified": false,
+  "suppressed_unverified_or_late": 0,
   "suppression_reasons": {
-    "stale_live_score": 8,
-    "unique_live_score_not_found": 394
+    "unique_live_score_not_found": 264
   },
   "survivability_cleared": 0,
-  "tracking_observations": 10
+  "tracking_observations": 0
 }
