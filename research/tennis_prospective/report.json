@@ -1,5 +1,5 @@
 {
-  "already_moved_postmortems": 193,
+  "already_moved_postmortems": 197,
   "by_lane": {
     "DEEP REVERSAL": {
       "1-4c": {
@@ -136,7 +136,7 @@
         "wins": 0
       },
       "10-15c": {
-        "settled": 14,
+        "settled": 15,
         "wins": 2
       },
       "15-20c": {
@@ -152,25 +152,25 @@
         "wins": 0
       },
       "causal_forward": {
-        "evaluated": 163,
+        "evaluated": 164,
         "minimum_prior_verified": 30,
-        "model_brier": 0.236216,
-        "quote_brier": 0.218067,
+        "model_brier": 0.234983,
+        "quote_brier": 0.216857,
         "sufficient_for_exploration": true,
         "trained_on_future_results": false
       },
       "chronological_out_of_sample_ready": true,
       "fees_fills_slippage": "unknown; not realized ROI",
       "first_half_win_rate": 0.36082474226804123,
-      "hypothetical_gross_dollars_per_contract": 13.08,
-      "losses": 128,
-      "model_brier": 0.22995859933102578,
+      "hypothetical_gross_dollars_per_contract": 12.94,
+      "losses": 129,
+      "model_brier": 0.22895380281197436,
       "observations": 197,
-      "pending": 3,
-      "quote_brier": 0.21709587628865978,
-      "second_half_win_rate": 0.31958762886597936,
-      "settled": 194,
-      "win_rate": 0.3402061855670103,
+      "pending": 2,
+      "quote_brier": 0.21608307692307693,
+      "second_half_win_rate": 0.3163265306122449,
+      "settled": 195,
+      "win_rate": 0.3384615384615385,
       "wins": 66
     },
     "WATCH": {
@@ -219,40 +219,40 @@
   },
   "extreme_dip_quote_snapshots": 1506,
   "last_worker_run": {
-    "confirmed_radar_signals": 2,
+    "confirmed_radar_signals": 0,
     "early_watches": 0,
     "errors": [],
     "extreme_dip_observations": 0,
     "healthy": true,
-    "model_sides": 78,
+    "model_sides": 76,
     "new_settlements": 0,
     "new_signals": 0,
-    "observed_at": "2026-12-04T22:52:27.116102+00:00",
-    "open_contracts": 100,
-    "pending_settlements": 8,
+    "observed_at": "2026-12-04T22:56:57.781487+00:00",
+    "open_contracts": 98,
+    "pending_settlements": 7,
     "post_surge_audits": 1,
-    "price_only_scanned": 14,
-    "price_only_watches": 1,
+    "price_only_scanned": 12,
+    "price_only_watches": 0,
     "push_accepted": 0,
     "push_configured": true,
     "push_failed": 0,
     "push_rejection_reasons": {
       "stale_live_score": 2,
-      "unique_live_score_not_found": 98
+      "unique_live_score_not_found": 96
     },
     "quoted_snapshots_added": 1,
     "recovery_building": 0,
     "score_states": 2,
-    "settlement_checks_due": 3,
+    "settlement_checks_due": 0,
     "survivability_cleared": 0
   },
   "no_hindsight": "first observations are immutable; no holdout was reopened",
   "push_accepted_notifications": 67,
-  "recorded_snapshots": 7910,
+  "recorded_snapshots": 7914,
   "recovery_building_quote_snapshots": 150,
   "schema_version": 1,
   "status": "prospective observational research, no confirmed model uplift",
   "total_observations": 873,
-  "total_pending": 8,
-  "total_settled": 865
+  "total_pending": 7,
+  "total_settled": 866
 }
