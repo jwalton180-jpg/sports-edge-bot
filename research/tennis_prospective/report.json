@@ -50,7 +50,7 @@
         "wins": 0
       },
       "10-15c": {
-        "settled": 51,
+        "settled": 52,
         "wins": 5
       },
       "15-20c": {
@@ -66,25 +66,25 @@
         "wins": 4
       },
       "causal_forward": {
-        "evaluated": 182,
+        "evaluated": 183,
         "minimum_prior_verified": 30,
-        "model_brier": 0.183358,
-        "quote_brier": 0.125613,
+        "model_brier": 0.182986,
+        "quote_brier": 0.125033,
         "sufficient_for_exploration": true,
         "trained_on_future_results": false
       },
       "chronological_out_of_sample_ready": true,
       "fees_fills_slippage": "unknown; not realized ROI",
-      "first_half_win_rate": 0.18867924528301888,
-      "hypothetical_gross_dollars_per_contract": 1.8,
-      "losses": 181,
-      "model_brier": 0.17571886071777934,
+      "first_half_win_rate": 0.18691588785046728,
+      "hypothetical_gross_dollars_per_contract": 1.66,
+      "losses": 182,
+      "model_brier": 0.17543616617767757,
       "observations": 215,
-      "pending": 2,
-      "quote_brier": 0.12586103286384978,
+      "pending": 1,
+      "quote_brier": 0.12536448598130842,
       "second_half_win_rate": 0.11214953271028037,
-      "settled": 213,
-      "win_rate": 0.15023474178403756,
+      "settled": 214,
+      "win_rate": 0.14953271028037382,
       "wins": 32
     },
     "RECOVERY BUILDING \u2014 RESEARCH": {
@@ -225,11 +225,11 @@
     "extreme_dip_observations": 0,
     "healthy": true,
     "model_sides": 40,
-    "new_settlements": 0,
+    "new_settlements": 1,
     "new_signals": 0,
-    "observed_at": "2026-12-06T02:21:15.601747+00:00",
+    "observed_at": "2026-12-06T02:25:36.163897+00:00",
     "open_contracts": 102,
-    "pending_settlements": 6,
+    "pending_settlements": 5,
     "post_surge_audits": 0,
     "price_only_scanned": 29,
     "price_only_watches": 0,
@@ -242,7 +242,7 @@
     "quoted_snapshots_added": 0,
     "recovery_building": 0,
     "score_states": 0,
-    "settlement_checks_due": 0,
+    "settlement_checks_due": 1,
     "survivability_cleared": 0
   },
   "no_hindsight": "first observations are immutable; no holdout was reopened",
@@ -252,6 +252,6 @@
   "schema_version": 1,
   "status": "prospective observational research, no confirmed model uplift",
   "total_observations": 875,
-  "total_pending": 6,
-  "total_settled": 869
+  "total_pending": 5,
+  "total_settled": 870
 }
