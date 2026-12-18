@@ -46,7 +46,7 @@
     },
     "EARLY WATCH \u2014 RESEARCH": {
       "1-4c": {
-        "settled": 8,
+        "settled": 9,
         "wins": 0
       },
       "10-15c": {
@@ -66,25 +66,25 @@
         "wins": 4
       },
       "causal_forward": {
-        "evaluated": 190,
+        "evaluated": 191,
         "minimum_prior_verified": 30,
-        "model_brier": 0.179667,
-        "quote_brier": 0.124733,
+        "model_brier": 0.183656,
+        "quote_brier": 0.124082,
         "sufficient_for_exploration": true,
         "trained_on_future_results": false
       },
       "chronological_out_of_sample_ready": true,
       "fees_fills_slippage": "unknown; not realized ROI",
-      "first_half_win_rate": 0.19090909090909092,
-      "hypothetical_gross_dollars_per_contract": 1.64,
-      "losses": 188,
-      "model_brier": 0.1728217007841629,
+      "first_half_win_rate": 0.1981981981981982,
+      "hypothetical_gross_dollars_per_contract": 1.62,
+      "losses": 189,
+      "model_brier": 0.17628450211830632,
       "observations": 223,
-      "pending": 2,
-      "quote_brier": 0.12509592760180996,
-      "second_half_win_rate": 0.10810810810810811,
-      "settled": 221,
-      "win_rate": 0.1493212669683258,
+      "pending": 1,
+      "quote_brier": 0.12453423423423424,
+      "second_half_win_rate": 0.0990990990990991,
+      "settled": 222,
+      "win_rate": 0.14864864864864866,
       "wins": 33
     },
     "RECOVERY BUILDING \u2014 RESEARCH": {
@@ -219,7 +219,7 @@
   },
   "extreme_dip_quote_snapshots": 1528,
   "last_worker_run": {
-    "confirmed_radar_signals": 0,
+    "confirmed_radar_signals": 1,
     "early_watches": 0,
     "errors": [],
     "extreme_dip_observations": 0,
@@ -227,12 +227,12 @@
     "model_sides": 58,
     "new_settlements": 0,
     "new_signals": 0,
-    "observed_at": "2026-12-18T18:51:59.889830+00:00",
+    "observed_at": "2026-12-18T18:56:19.846537+00:00",
     "open_contracts": 62,
-    "pending_settlements": 6,
+    "pending_settlements": 5,
     "post_surge_audits": 0,
-    "price_only_scanned": 10,
-    "price_only_watches": 0,
+    "price_only_scanned": 12,
+    "price_only_watches": 1,
     "push_accepted": 0,
     "push_configured": true,
     "push_failed": 0,
@@ -241,7 +241,7 @@
     },
     "quoted_snapshots_added": 0,
     "recovery_building": 0,
-    "score_states": 4,
+    "score_states": 6,
     "settlement_checks_due": 0,
     "survivability_cleared": 0
   },
@@ -252,6 +252,6 @@
   "schema_version": 1,
   "status": "prospective observational research, no confirmed model uplift",
   "total_observations": 896,
-  "total_pending": 6,
-  "total_settled": 890
+  "total_pending": 5,
+  "total_settled": 891
 }
