@@ -50,42 +50,42 @@
         "wins": 0
       },
       "10-15c": {
-        "settled": 52,
+        "settled": 53,
         "wins": 5
       },
       "15-20c": {
-        "settled": 97,
-        "wins": 17
+        "settled": 98,
+        "wins": 18
       },
       "20-25c": {
         "settled": 26,
         "wins": 6
       },
       "4-10c": {
-        "settled": 34,
+        "settled": 35,
         "wins": 4
       },
       "causal_forward": {
-        "evaluated": 186,
+        "evaluated": 189,
         "minimum_prior_verified": 30,
-        "model_brier": 0.181453,
-        "quote_brier": 0.123503,
+        "model_brier": 0.180198,
+        "quote_brier": 0.125274,
         "sufficient_for_exploration": true,
         "trained_on_future_results": false
       },
       "chronological_out_of_sample_ready": true,
       "fees_fills_slippage": "unknown; not realized ROI",
-      "first_half_win_rate": 0.19444444444444445,
-      "hypothetical_gross_dollars_per_contract": 1.14,
-      "losses": 185,
-      "model_brier": 0.17422692229816128,
+      "first_half_win_rate": 0.19090909090909092,
+      "hypothetical_gross_dollars_per_contract": 1.79,
+      "losses": 187,
+      "model_brier": 0.17324729220545454,
       "observations": 222,
-      "pending": 5,
-      "quote_brier": 0.12404792626728112,
-      "second_half_win_rate": 0.10091743119266056,
-      "settled": 217,
-      "win_rate": 0.14746543778801843,
-      "wins": 32
+      "pending": 2,
+      "quote_brier": 0.12556227272727274,
+      "second_half_win_rate": 0.10909090909090909,
+      "settled": 220,
+      "win_rate": 0.15,
+      "wins": 33
     },
     "RECOVERY BUILDING \u2014 RESEARCH": {
       "1-4c": {
@@ -105,29 +105,29 @@
         "wins": 0
       },
       "4-10c": {
-        "settled": 21,
+        "settled": 22,
         "wins": 1
       },
       "causal_forward": {
-        "evaluated": 6,
+        "evaluated": 7,
         "minimum_prior_verified": 30,
-        "model_brier": 0.235708,
-        "quote_brier": 0.257683,
+        "model_brier": 0.208403,
+        "quote_brier": 0.221786,
         "sufficient_for_exploration": false,
         "trained_on_future_results": false
       },
       "chronological_out_of_sample_ready": false,
       "fees_fills_slippage": "unknown; not realized ROI",
       "first_half_win_rate": 0.1111111111111111,
-      "hypothetical_gross_dollars_per_contract": 0.47,
-      "losses": 32,
-      "model_brier": 0.12882552118991666,
+      "hypothetical_gross_dollars_per_contract": 0.39,
+      "losses": 33,
+      "model_brier": 0.12654835541962162,
       "observations": 37,
-      "pending": 1,
-      "quote_brier": 0.09518055555555556,
-      "second_half_win_rate": 0.1111111111111111,
-      "settled": 36,
-      "win_rate": 0.1111111111111111,
+      "pending": 0,
+      "quote_brier": 0.09278108108108107,
+      "second_half_win_rate": 0.10526315789473684,
+      "settled": 37,
+      "win_rate": 0.10810810810810811,
       "wins": 4
     },
     "REVERSAL SIGNAL": {
@@ -187,34 +187,34 @@
         "wins": 7
       },
       "20-25c": {
-        "settled": 70,
-        "wins": 13
+        "settled": 71,
+        "wins": 14
       },
       "4-10c": {
         "settled": 16,
         "wins": 2
       },
       "causal_forward": {
-        "evaluated": 381,
+        "evaluated": 382,
         "minimum_prior_verified": 30,
-        "model_brier": 0.21175,
-        "quote_brier": 0.193499,
+        "model_brier": 0.211635,
+        "quote_brier": 0.194626,
         "sufficient_for_exploration": true,
         "trained_on_future_results": false
       },
       "chronological_out_of_sample_ready": true,
       "fees_fills_slippage": "unknown; not realized ROI",
       "first_half_win_rate": 0.3175355450236967,
-      "hypothetical_gross_dollars_per_contract": 3.34,
+      "hypothetical_gross_dollars_per_contract": 4.13,
       "losses": 296,
-      "model_brier": 0.2117949546713436,
+      "model_brier": 0.21169124798068084,
       "observations": 426,
-      "pending": 4,
-      "quote_brier": 0.19657535545023697,
-      "second_half_win_rate": 0.2796208530805687,
-      "settled": 422,
-      "win_rate": 0.2985781990521327,
-      "wins": 126
+      "pending": 3,
+      "quote_brier": 0.19758605200945628,
+      "second_half_win_rate": 0.2830188679245283,
+      "settled": 423,
+      "win_rate": 0.30023640661938533,
+      "wins": 127
     }
   },
   "extreme_dip_quote_snapshots": 1528,
@@ -224,34 +224,35 @@
     "errors": [],
     "extreme_dip_observations": 0,
     "healthy": true,
-    "model_sides": 110,
+    "model_sides": 74,
     "new_settlements": 0,
     "new_signals": 0,
-    "observed_at": "2026-12-18T07:29:12.237902+00:00",
-    "open_contracts": 132,
-    "pending_settlements": 10,
+    "observed_at": "2026-12-18T14:06:39.983164+00:00",
+    "open_contracts": 96,
+    "pending_settlements": 5,
     "post_surge_audits": 0,
-    "price_only_scanned": 27,
+    "price_only_scanned": 20,
     "price_only_watches": 1,
     "push_accepted": 0,
     "push_configured": true,
     "push_failed": 0,
     "push_rejection_reasons": {
-      "unique_live_score_not_found": 132
+      "stale_live_score": 2,
+      "unique_live_score_not_found": 94
     },
-    "quoted_snapshots_added": 0,
+    "quoted_snapshots_added": 1,
     "recovery_building": 0,
-    "score_states": 0,
+    "score_states": 4,
     "settlement_checks_due": 0,
     "survivability_cleared": 0
   },
   "no_hindsight": "first observations are immutable; no holdout was reopened",
   "push_accepted_notifications": 67,
-  "recorded_snapshots": 8054,
+  "recorded_snapshots": 8058,
   "recovery_building_quote_snapshots": 153,
   "schema_version": 1,
   "status": "prospective observational research, no confirmed model uplift",
   "total_observations": 893,
-  "total_pending": 10,
-  "total_settled": 883
+  "total_pending": 5,
+  "total_settled": 888
 }
