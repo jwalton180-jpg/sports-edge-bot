@@ -3,24 +3,24 @@
   "by_lane": {},
   "extreme_dip_quote_snapshots": 0,
   "last_worker_run": {
-    "cheap_contracts": 11,
+    "cheap_contracts": 12,
     "errors": [],
     "healthy": true,
-    "history_contracts": 11,
+    "history_contracts": 12,
     "late_poll_gap": true,
-    "live_score_states": 2,
-    "observed_at": "2026-12-19T19:25:57.354228+00:00",
-    "open_contracts": 52,
-    "poll_gap_minutes": 212.3,
+    "live_score_states": 0,
+    "observed_at": "2026-12-19T22:26:17.700536+00:00",
+    "open_contracts": 54,
+    "poll_gap_minutes": 180.3,
     "post_alert_bid_samples": 0,
     "post_alert_eligible": 0,
     "push_accepted": 0,
     "push_configured": true,
     "push_failed": 0,
-    "score_verified": true,
+    "score_verified": false,
     "suppressed_unverified_or_late": 0,
     "suppression_reasons": {
-      "unique_live_score_not_found": 52
+      "unique_live_score_not_found": 54
     },
     "survivability_cleared": 0,
     "tracking_observations": 0
