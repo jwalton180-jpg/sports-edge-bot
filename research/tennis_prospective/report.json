@@ -221,27 +221,29 @@
   "last_worker_run": {
     "confirmed_radar_signals": 0,
     "early_watches": 0,
-    "errors": [
-      "RuntimeError: Tennis market coverage incomplete: KXITFMATCH: HTTPError"
-    ],
+    "errors": [],
     "extreme_dip_observations": 0,
-    "healthy": false,
-    "model_sides": 0,
+    "healthy": true,
+    "model_sides": 68,
     "new_settlements": 0,
     "new_signals": 0,
-    "observed_at": "2026-12-22T23:22:19.685220+00:00",
-    "open_contracts": 0,
+    "observed_at": "2026-12-23T03:23:22.550377+00:00",
+    "open_contracts": 146,
     "pending_settlements": 2,
     "post_surge_audits": 0,
-    "price_only_scanned": 0,
-    "price_only_watches": 0,
+    "price_only_scanned": 41,
+    "price_only_watches": 1,
     "push_accepted": 0,
-    "push_configured": false,
+    "push_configured": true,
     "push_failed": 0,
+    "push_rejection_reasons": {
+      "unique_live_score_not_found": 146
+    },
     "quoted_snapshots_added": 0,
     "recovery_building": 0,
     "score_states": 0,
-    "settlement_checks_due": 0
+    "settlement_checks_due": 0,
+    "survivability_cleared": 0
   },
   "no_hindsight": "first observations are immutable; no holdout was reopened",
   "push_accepted_notifications": 67,
