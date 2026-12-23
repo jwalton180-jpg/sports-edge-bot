@@ -1,23 +1,23 @@
 {
-  "cheap_contracts": 39,
-  "errors": [],
-  "healthy": true,
-  "history_contracts": 39,
+  "cheap_contracts": 0,
+  "errors": [
+    "RuntimeError: Tennis market coverage incomplete: KXATPCHALLENGERMATCH: HTTPError, KXATPMATCH: HTTPError, KXITFMATCH: HTTPError, KXITFWMATCH: HTTPError, KXWTACHALLENGERMATCH: HTTPError, KXWTAMATCH: HTTPError"
+  ],
+  "healthy": false,
+  "history_contracts": 0,
   "late_poll_gap": true,
   "live_score_states": 0,
-  "observed_at": "2026-12-23T07:20:12.213962+00:00",
-  "open_contracts": 130,
-  "poll_gap_minutes": 364.0,
+  "observed_at": "2026-12-23T14:59:48.586661+00:00",
+  "open_contracts": 0,
+  "poll_gap_minutes": 459.6,
   "post_alert_bid_samples": 0,
   "post_alert_eligible": 0,
   "push_accepted": 0,
-  "push_configured": true,
+  "push_configured": false,
   "push_failed": 0,
   "score_verified": false,
-  "suppressed_unverified_or_late": 4,
-  "suppression_reasons": {
-    "unique_live_score_not_found": 130
-  },
+  "suppressed_unverified_or_late": 0,
+  "suppression_reasons": {},
   "survivability_cleared": 0,
-  "tracking_observations": 4
+  "tracking_observations": 0
 }
