@@ -1,23 +1,23 @@
 {
-  "cheap_contracts": 41,
-  "errors": [
-    "RuntimeError: No Kalshi candle histories returned for cheap contracts"
-  ],
-  "healthy": false,
-  "history_contracts": 0,
+  "cheap_contracts": 42,
+  "errors": [],
+  "healthy": true,
+  "history_contracts": 42,
   "late_poll_gap": true,
   "live_score_states": 0,
-  "observed_at": "2026-12-22T21:04:38.938276+00:00",
+  "observed_at": "2026-12-23T01:16:11.083064+00:00",
   "open_contracts": 152,
-  "poll_gap_minutes": 319.2,
+  "poll_gap_minutes": 251.5,
   "post_alert_bid_samples": 0,
   "post_alert_eligible": 0,
   "push_accepted": 0,
-  "push_configured": false,
+  "push_configured": true,
   "push_failed": 0,
   "score_verified": false,
   "suppressed_unverified_or_late": 0,
-  "suppression_reasons": {},
+  "suppression_reasons": {
+    "unique_live_score_not_found": 152
+  },
   "survivability_cleared": 0,
   "tracking_observations": 0
 }
