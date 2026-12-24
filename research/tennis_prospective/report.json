@@ -195,31 +195,31 @@
         "wins": 2
       },
       "causal_forward": {
-        "evaluated": 385,
+        "evaluated": 386,
         "minimum_prior_verified": 30,
-        "model_brier": 0.211446,
-        "quote_brier": 0.1936,
+        "model_brier": 0.211563,
+        "quote_brier": 0.194094,
         "sufficient_for_exploration": true,
         "trained_on_future_results": false
       },
       "chronological_out_of_sample_ready": true,
       "fees_fills_slippage": "unknown; not realized ROI",
       "first_half_win_rate": 0.3145539906103286,
-      "hypothetical_gross_dollars_per_contract": 3.52,
+      "hypothetical_gross_dollars_per_contract": 4.14,
       "losses": 299,
-      "model_brier": 0.21151971470714553,
+      "model_brier": 0.21162538878699064,
       "observations": 428,
-      "pending": 2,
-      "quote_brier": 0.1966380281690141,
-      "second_half_win_rate": 0.28169014084507044,
-      "settled": 426,
-      "win_rate": 0.2981220657276995,
-      "wins": 127
+      "pending": 1,
+      "quote_brier": 0.1970777517564403,
+      "second_half_win_rate": 0.2850467289719626,
+      "settled": 427,
+      "win_rate": 0.2997658079625293,
+      "wins": 128
     }
   },
   "extreme_dip_quote_snapshots": 1528,
   "last_worker_run": {
-    "confirmed_radar_signals": 3,
+    "confirmed_radar_signals": 0,
     "early_watches": 0,
     "errors": [],
     "extreme_dip_observations": 0,
@@ -227,17 +227,17 @@
     "model_sides": 26,
     "new_settlements": 0,
     "new_signals": 0,
-    "observed_at": "2026-12-24T16:51:09.756747+00:00",
-    "open_contracts": 36,
-    "pending_settlements": 2,
+    "observed_at": "2026-12-24T21:37:12.078822+00:00",
+    "open_contracts": 48,
+    "pending_settlements": 1,
     "post_surge_audits": 0,
-    "price_only_scanned": 9,
-    "price_only_watches": 2,
+    "price_only_scanned": 10,
+    "price_only_watches": 0,
     "push_accepted": 0,
     "push_configured": true,
     "push_failed": 0,
     "push_rejection_reasons": {
-      "unique_live_score_not_found": 36
+      "unique_live_score_not_found": 48
     },
     "quoted_snapshots_added": 0,
     "recovery_building": 0,
@@ -252,6 +252,6 @@
   "schema_version": 1,
   "status": "prospective observational research, no confirmed model uplift",
   "total_observations": 898,
-  "total_pending": 2,
-  "total_settled": 896
+  "total_pending": 1,
+  "total_settled": 897
 }
