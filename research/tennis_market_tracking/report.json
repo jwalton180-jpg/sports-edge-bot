@@ -9,9 +9,9 @@
     "history_contracts": 0,
     "late_poll_gap": true,
     "live_score_states": 0,
-    "observed_at": "2026-12-26T16:24:00.622655+00:00",
-    "open_contracts": 8,
-    "poll_gap_minutes": 372.5,
+    "observed_at": "2026-12-26T20:14:52.993718+00:00",
+    "open_contracts": 12,
+    "poll_gap_minutes": 230.9,
     "post_alert_bid_samples": 0,
     "post_alert_eligible": 0,
     "push_accepted": 0,
@@ -20,7 +20,7 @@
     "score_verified": false,
     "suppressed_unverified_or_late": 0,
     "suppression_reasons": {
-      "unique_live_score_not_found": 8
+      "unique_live_score_not_found": 12
     },
     "survivability_cleared": 0,
     "tracking_observations": 0
