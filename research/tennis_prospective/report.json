@@ -195,26 +195,26 @@
         "wins": 2
       },
       "causal_forward": {
-        "evaluated": 386,
+        "evaluated": 387,
         "minimum_prior_verified": 30,
-        "model_brier": 0.211563,
-        "quote_brier": 0.194094,
+        "model_brier": 0.212459,
+        "quote_brier": 0.195008,
         "sufficient_for_exploration": true,
         "trained_on_future_results": false
       },
       "chronological_out_of_sample_ready": true,
       "fees_fills_slippage": "unknown; not realized ROI",
-      "first_half_win_rate": 0.3145539906103286,
-      "hypothetical_gross_dollars_per_contract": 4.14,
+      "first_half_win_rate": 0.3177570093457944,
+      "hypothetical_gross_dollars_per_contract": 4.88,
       "losses": 299,
-      "model_brier": 0.21162538878699064,
+      "model_brier": 0.21243599164412616,
       "observations": 428,
-      "pending": 1,
-      "quote_brier": 0.1970777517564403,
+      "pending": 0,
+      "quote_brier": 0.19789672897196262,
       "second_half_win_rate": 0.2850467289719626,
-      "settled": 427,
-      "win_rate": 0.2997658079625293,
-      "wins": 128
+      "settled": 428,
+      "win_rate": 0.3014018691588785,
+      "wins": 129
     }
   },
   "extreme_dip_quote_snapshots": 1528,
@@ -224,20 +224,20 @@
     "errors": [],
     "extreme_dip_observations": 0,
     "healthy": true,
-    "model_sides": 22,
+    "model_sides": 20,
     "new_settlements": 0,
     "new_signals": 0,
-    "observed_at": "2026-12-27T23:42:07.569908+00:00",
-    "open_contracts": 50,
-    "pending_settlements": 1,
+    "observed_at": "2026-12-28T03:15:46.314718+00:00",
+    "open_contracts": 48,
+    "pending_settlements": 0,
     "post_surge_audits": 0,
-    "price_only_scanned": 10,
+    "price_only_scanned": 12,
     "price_only_watches": 0,
     "push_accepted": 0,
     "push_configured": true,
     "push_failed": 0,
     "push_rejection_reasons": {
-      "unique_live_score_not_found": 50
+      "unique_live_score_not_found": 48
     },
     "quoted_snapshots_added": 0,
     "recovery_building": 0,
@@ -252,6 +252,6 @@
   "schema_version": 1,
   "status": "prospective observational research, no confirmed model uplift",
   "total_observations": 898,
-  "total_pending": 1,
-  "total_settled": 897
+  "total_pending": 0,
+  "total_settled": 898
 }
