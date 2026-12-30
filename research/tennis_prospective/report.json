@@ -227,17 +227,17 @@
     "model_sides": 32,
     "new_settlements": 0,
     "new_signals": 0,
-    "observed_at": "2026-12-30T16:08:41.794561+00:00",
-    "open_contracts": 42,
+    "observed_at": "2026-12-30T16:13:02.056926+00:00",
+    "open_contracts": 40,
     "pending_settlements": 0,
     "post_surge_audits": 0,
-    "price_only_scanned": 13,
+    "price_only_scanned": 12,
     "price_only_watches": 0,
     "push_accepted": 0,
     "push_configured": true,
     "push_failed": 0,
     "push_rejection_reasons": {
-      "unique_live_score_not_found": 42
+      "unique_live_score_not_found": 40
     },
     "quoted_snapshots_added": 0,
     "recovery_building": 0,
