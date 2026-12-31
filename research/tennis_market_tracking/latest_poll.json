@@ -1,5 +1,5 @@
 {
-  "cheap_contracts": 24,
+  "cheap_contracts": 25,
   "errors": [
     "RuntimeError: No Kalshi candle histories returned for cheap contracts"
   ],
@@ -7,9 +7,9 @@
   "history_contracts": 0,
   "late_poll_gap": true,
   "live_score_states": 0,
-  "observed_at": "2026-12-30T22:59:19.995052+00:00",
-  "open_contracts": 82,
-  "poll_gap_minutes": 310.9,
+  "observed_at": "2026-12-31T03:31:31.998934+00:00",
+  "open_contracts": 80,
+  "poll_gap_minutes": 272.2,
   "post_alert_bid_samples": 0,
   "post_alert_eligible": 0,
   "push_accepted": 0,
