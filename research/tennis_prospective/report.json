@@ -219,7 +219,7 @@
   },
   "extreme_dip_quote_snapshots": 1528,
   "last_worker_run": {
-    "confirmed_radar_signals": 0,
+    "confirmed_radar_signals": 3,
     "early_watches": 0,
     "errors": [],
     "extreme_dip_observations": 0,
@@ -227,7 +227,7 @@
     "model_sides": 90,
     "new_settlements": 0,
     "new_signals": 0,
-    "observed_at": "2027-01-01T11:43:42.317851+00:00",
+    "observed_at": "2027-01-01T11:48:09.652653+00:00",
     "open_contracts": 104,
     "pending_settlements": 0,
     "post_surge_audits": 0,
