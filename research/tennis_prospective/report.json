@@ -58,7 +58,7 @@
         "wins": 18
       },
       "20-25c": {
-        "settled": 26,
+        "settled": 27,
         "wins": 6
       },
       "4-10c": {
@@ -66,25 +66,25 @@
         "wins": 4
       },
       "causal_forward": {
-        "evaluated": 192,
+        "evaluated": 193,
         "minimum_prior_verified": 30,
-        "model_brier": 0.183611,
-        "quote_brier": 0.123469,
+        "model_brier": 0.183213,
+        "quote_brier": 0.123037,
         "sufficient_for_exploration": true,
         "trained_on_future_results": false
       },
       "chronological_out_of_sample_ready": true,
       "fees_fills_slippage": "unknown; not realized ROI",
-      "first_half_win_rate": 0.1981981981981982,
-      "hypothetical_gross_dollars_per_contract": 1.54,
-      "losses": 190,
-      "model_brier": 0.17627916223151568,
+      "first_half_win_rate": 0.19642857142857142,
+      "hypothetical_gross_dollars_per_contract": 1.34,
+      "losses": 191,
+      "model_brier": 0.17596907000084375,
       "observations": 224,
-      "pending": 1,
-      "quote_brier": 0.12400448430493274,
+      "pending": 0,
+      "quote_brier": 0.1236294642857143,
       "second_half_win_rate": 0.09821428571428571,
-      "settled": 223,
-      "win_rate": 0.14798206278026907,
+      "settled": 224,
+      "win_rate": 0.14732142857142858,
       "wins": 33
     },
     "RECOVERY BUILDING \u2014 RESEARCH": {
@@ -224,25 +224,25 @@
     "errors": [],
     "extreme_dip_observations": 0,
     "healthy": true,
-    "model_sides": 184,
-    "new_settlements": 0,
+    "model_sides": 208,
+    "new_settlements": 1,
     "new_signals": 0,
-    "observed_at": "2027-01-02T14:38:43.415833+00:00",
-    "open_contracts": 226,
-    "pending_settlements": 4,
+    "observed_at": "2027-01-02T19:40:11.301697+00:00",
+    "open_contracts": 262,
+    "pending_settlements": 3,
     "post_surge_audits": 0,
-    "price_only_scanned": 35,
+    "price_only_scanned": 45,
     "price_only_watches": 0,
     "push_accepted": 0,
     "push_configured": true,
     "push_failed": 0,
     "push_rejection_reasons": {
-      "unique_live_score_not_found": 226
+      "unique_live_score_not_found": 262
     },
     "quoted_snapshots_added": 0,
     "recovery_building": 0,
     "score_states": 0,
-    "settlement_checks_due": 0,
+    "settlement_checks_due": 1,
     "survivability_cleared": 0
   },
   "no_hindsight": "first observations are immutable; no holdout was reopened",
@@ -252,6 +252,6 @@
   "schema_version": 1,
   "status": "prospective observational research, no confirmed model uplift",
   "total_observations": 902,
-  "total_pending": 4,
-  "total_settled": 898
+  "total_pending": 3,
+  "total_settled": 899
 }
